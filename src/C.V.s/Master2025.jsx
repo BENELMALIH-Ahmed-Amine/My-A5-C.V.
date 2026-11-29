@@ -1,5 +1,6 @@
 import React from 'react';
 import Profil from '../assets/Profil.jpg'
+
 import { BsFillTelephoneFill } from 'react-icons/bs';
 import { FaMapMarkerAlt } from 'react-icons/fa';
 import { FaCalendarDays } from 'react-icons/fa6';
@@ -12,7 +13,7 @@ const Master2025 = () => {
     let array = Object.keys(Icons)
     console.log(array);
 
-    const selected = [array[0], array[1], array[2], array[3], array[13], array[15],, array[16],, array[17]]
+    const selected = [array[16], array[17], array[18], array[3], array[13], array[15], array[0], array[1], array[2],]
     console.log(selected);
 
     return (
@@ -21,7 +22,7 @@ const Master2025 = () => {
                 <section className='w-full pb-[2%] bg-amber-50d0 flex items-center justify-between  '>
                     <div className="w-[77%] h-[90%] flex flex-col items-center">
                         <legend className='font-bold text-[40px] pl-2'>Ahmed Amine Benelmalih</legend>
-                        <legend className='font-semibold mb-7 text-[25px] underline'>Masterant en Génomique et Bioinformatique</legend>
+                        <legend className='font-semibold mb-7 text-[25px] underline'>M2 en Génomique et Bioinformatique</legend>
                         <section className="w-fullh-full text-[16px] flex justify-around items-center gap-4">
                             <div className='space-y-[6px]'>
                                 <div className='flex gap-2 items-center'>
@@ -50,8 +51,8 @@ const Master2025 = () => {
                     </div>
                 </section>
 
-                <section className='w-full h-[60%] pt-3 pb-3.5 flex items-center divide-x-[2px] divide-blue-300'>
-                    <section className='w-[39.9%] h-full mr-2 pr-3 text-[16px] divide-y-[2px] divide-blue-300'>
+                <section className='w-full h-[64.7%] pt-3 pb-3.5 flex items-center divide-x-[2px] divide-blue-300'>
+                    <section className='w-[32.5%] h-full mr-2 pr-3 text-[16px] divide-y-[2px] divide-blue-300'>
                         {/* TECHINQUES */}
                         <section className='w-full'>
                             <legend className='font-bold mb-1m.5 text-[18px]'>TECHINQUES</legend>
@@ -76,13 +77,13 @@ const Master2025 = () => {
                             <p className='ml-1'>- Socialité et Travail en équipe.</p>
                             <p className='ml-1'>- Sens de responsabilité et Leadership.</p>
                             <p className='ml-1'>- Curiosité Scientifique.</p>
-                            <p className='ml-1'>- Curiosité Scientifique.</p>
+                            <p className='ml-1'>- lorem</p>
                         </section>
 
                         {/* CENTRES D'INTERÊT */}
                         <section className='pt-[4px] pb-[8px]'>
                             <legend className='font-bold mb-1 text-[18px]'>CENTRES D'INTERÊT</legend>
-                            <p className='ml-1'>- Conférences: <br /><span className='ml-2.5'>Scientifique/Culturelle et Thèses <span className='ml-[11px]'>Doctorales.</span></span></p>
+                            <p className='ml-1'>- Conférences: <br /><span className='ml-2.5'>Scientifique/Culturelle et <span className='ml-2.5'>Thèses Doctorales.</span></span></p>
                             <p className='ml-1'>- Histoire: <br /><span className='ml-2.5'>Culturel/Religieux.</span></p>
                             <p className='ml-1'>- Lecture: <br /><span className='ml-2.5'>Littéraire/Scientifique.</span></p>
                         </section>
@@ -98,12 +99,11 @@ const Master2025 = () => {
                         </section>
                     </section>
 
-                    <section className='w-[60%] h-full ml-1.5 divide-y-[2px] divide-blue-300 leading-[23px]'>
+                    <section className='w-[65%] h-full ml-1.5 divide-y-[2px] divide-blue-300 leading-[23px]'>
                         <article className='flex flex-col text-[16px] pb-[5px] pr-3 leading-[25px]'>
-                            <p>&nbsp;&nbsp;Masterant en Génomique et Bioinformatique.
-                                Fort d'un sens du leadership et un esprit collaboratif avec les équipes multidisciplinaires.</p>
+                            <p>&nbsp;&nbsp;M2 en Génomique et Bioinformatique à la FSR-UM5, doté d'un esprit collaboratif multidisciplinaire, je souhaite réaliser mon PFE au sein du Hub de Médecine de Précision du CHUI Mohammed VI de Rabat.</p>
 
-                            <p>&nbsp;&nbsp;Je souhaite intégrer un stage pratique pour développer mes compétences en bioinformatique appliquée. Mon objectif est de mettre en œuvre des analyses de données réelles, et de contribuer à des projets concrets.</p>
+                            <p>&nbsp;&nbsp;Motivé par la médecine de précision, je souhaite renforcer mes compétences en bioinformatique au service de patients atteints de cancers et de maladies rares nécessitant des plans thérapeutiques adaptés, en collaboration avec les équipes cliniques.</p>
                         </article>
 
                         {/* FORMATION */}
@@ -139,7 +139,7 @@ const Master2025 = () => {
                             </section>
 
                             <section className='flex flex-col ml-1 mb-1'>
-                                <legend className='text-[16px] font-semibold'>2 Projet-Finales Front-End & Back-End</legend>
+                                    <legend className='text-[16px] font-semibold'>2 Projet-Finaux Front-End & Back-End</legend>
                                 <div className='flex flex-col'>
                                     <p className='text-[15px] ml-2.5'>Y-nov Casablanca (2024) & LionsGeek-2M (2025)</p>
                                     <p className='text-[15px] ml-2.5'>- Manipulation du: LARAVEL, SQlite, Tailwind CSS.</p>
@@ -150,7 +150,7 @@ const Master2025 = () => {
                                 <legend className='text-[16px] font-semibold'>Technicien de laboratoire</legend>
                                 <div className='flex flex-col'>
                                     <p className='text-[15px] ml-2.5'>Hôpital El Hassani (02/8/23 - 30/9/23)</p>
-                                    <p className='text-[15px] ml-2.5'>- Tests sanguins (VS, NFS,...).</p>
+                                    <p className='text-[15px] ml-2.5'>- Tests sanguins (VS, NFS, ...).</p>
                                 </div>
                             </section>
                         </article>
@@ -161,11 +161,10 @@ const Master2025 = () => {
                 <section className='w-full pt-[.8%] flex flex-col'>
                     <legend className='text-[18px] font-bold'>CERTIFICATIONS ET ATTESTATIONS</legend>
                     <div className='text-[16px] ml-2 space-y-[1px]'>
-                        <p>+ Attestation de participation à "the 2nd Annual Cancer Research Congress" de MCRS / ICESCO & CM6 (2026).</p>
-                        <p>+ Certificat de participation à la "Sleep During Ramadan Islamic Fasting" / FSAC (2025).</p>
-                        <p>+ Mise à niveau: Bases informatiques / Y-nov Casablanca (2024).</p>
-                        <p>+ 2 Attestation de participation au séminaire: “Nutrition & Sport: Les clés pour gérer son stress”, <br /><span className='ml-[13px]'>et “L’épilepsie: Brisons les tabous, éclairons les esprits” / FSAC (2024).</span></p>
-                        <p>+ EF SET: 70% - C1 ADVANCED / CEER (Reading and Listening).</p>
+                        <p>+ EF SET: 70% - C1 ADVANCED / <span className='font-semibold'>CEER</span> (Reading and Listening).</p>
+                        <p>+ Participation à "the 2nd Annual Cancer Research Congress" de <span className='font-semibold'>MCRS / ICESCO & CM6 (2026)</span>.</p>
+                        <p>+ 2 participation au séminaire: “Nutrition & Sport: Les clés pour gérer son stress”, <br /><span className='ml-[13px]'></span>et “L’épilepsie: Brisons les tabous, éclairons les esprits” à <span className='font-semibold'>FSAC (2024).</span></p>
+                        <p>+ Participation à divers webinaires de <span className='font-semibold'>Labroots</span> comme "Advancing Cancer Research Through Liquid Biopsy and Circulating Biomarkers" (2026/2027).</p>
                     </div>
                 </section>
             </div>

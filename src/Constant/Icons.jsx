@@ -1,8 +1,9 @@
+// Office
 import Word from '../assets/Icons/Word.png'
 import Excel from '../assets/Icons/Excel.png'
 import Powerpoint from '../assets/Icons/Powerpoint.png'
 
-
+// Dev
 import VSCode from '../assets/Icons/VSCode.svg'
 import HTML5 from '../assets/Icons/HTML5.svg'
 import CSS3 from '../assets/Icons/CSS3.svg'
@@ -16,8 +17,13 @@ import Git from '../assets/Icons/Git.svg'
 import Laravel from '../assets/Icons/Laravel.svg'
 import SQLite from '../assets/Icons/SQLite.svg'
 import GitHub from '../assets/Icons/GitHub.svg'
-import R from '../assets/Icons/R.png'
-import RStudio from '../assets/Icons/RStudio.png'
+
+// Bioinformatics
+import R from '../assets/BioInfIcons/R.png'
+import RStudio from '../assets/BioInfIcons/RStudio.png'
+import BioConda from '../assets/BioInfIcons/BioConda.png'
+import NCBI from '../assets/BioInfIcons/NCBI.png'
 
 
-export default { Word, Excel, Powerpoint, VSCode, HTML5, CSS3, Bootstrap, Sass, JavaScript, React, JSON, TailwindCSS, Git, Laravel, SQLite, GitHub, R, RStudio }
+export default {
+    Word, Excel, Powerpoint, VSCode, HTML5, CSS3, Bootstrap, Sass, JavaScript, React, JSON, TailwindCSS, Git, Laravel, SQLite, GitHub, R, RStudio, BioConda, NCBI }
