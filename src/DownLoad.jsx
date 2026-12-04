@@ -50,7 +50,7 @@ const Download = () => {
     };
 
     return (
-        <button className='w-fit h-fit p-2 bg-amber-700 hover:bg-amber-500' onClick={downloadPDF} data-html2canvas-ignore="true">
+        <button className='absolute w-fit h-fit p-2 bg-amber-700 hover:bg-amber-500' onClick={downloadPDF} data-html2canvas-ignore="true">
             Download High-Quality PDF
         </button>
     );

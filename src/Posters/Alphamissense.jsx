@@ -2,6 +2,8 @@ import React from 'react';
 
 import EMBL from '../assets/EMBL.png';
 import DeepMind from '../assets/DeepMind.png';
+import Ensembl from '../assets/BioInfIcons/Ensembl.png';
+import UniProts from '../assets/BioInfIcons/UniProts.png';
 
 import Download from '../DownLoad';
 
@@ -20,18 +22,18 @@ const Alphamissense = () => {
             </header>
 
             {/* ================= 2. ABSTRACT STRIP ================= */}
-            <section className="bg-[#dceae1] border border-[#bfd4c7] rounded-lg px-4 py-1.5">
-                <p className="text-center text-[16px] leading-[1.38] text-[#14261c]">
-                    <span className="text-[17px] font-bold text-[#143624]">Abstract: </span>
+            <section className="bg-[#dceae1] border border-[#bfd4c7] rounded-lg px-4 py-1.5 mb-1">
+                <p className="text-center text-[16px] leading-[1.38] text-[#14261c] font-medium">
+                    <span className="text-[17px] font-extrabold text-[#143624]">Abstract: </span>
                     The vast majority of missense variants (MV) observed in the human genome are of unknown clinical significance.
                     AlphaMissense is an adaptation of AlphaFold fine-tuned on human and primate variant
-                    population frequency databases to predict and score MS pathogenicity from 0 to 1, by
+                    population frequency databases to predict and score Mv pathogenicity from 0 to 1, by
                     combining structural context and evolutionary conservation.
                 </p>
             </section>
 
             {/* ================= 3. MAIN 2-COLUMN BODY (Flex Row) ================= */}
-            <main className="flex flex-col min-h-0 gap-3">
+            <main className="relative flex flex-col min-h-0 gap-2">
                 <div className='flex h-fit gap-3'>
                     {/* ---------- LEFT COLUMN (42% width) ---------- */}
                     <div className="w-[50%] h-fit flex flex-col gap-2.5">
@@ -48,20 +50,19 @@ const Alphamissense = () => {
                                 <p>
                                     As clinical laboratories shifted from sequencing single genes to whole exome and
                                     genomes, doctors in the late 2000s and early 2010s routinely uncovered novel DNA
-                                    substitutions—forcing consortia like IARC (2008) and ACMG (2015) to formalize
-                                    Variants of Uncertain Significance (VUS) as an official clinical category.
+                                    substitutions—forcing consortia like <span className="font-bold">IARC (2008)</span> and <span className="font-bold">ACMG (2015)</span> to formalize
+                                    <span className="font-bold"> Variants of Uncertain Significance (VUS)</span> as an official clinical category.
                                 </p>
                                 <p>
                                     This crisis scale became undeniable with the launch of massive population
-                                    sequencing projects like ExAC and gnomAD (2014-2016), which revealed that every
-                                    healthy individual carries dozens of previously undocumented rare missense
-                                    variants (MV).
+                                    sequencing projects like <span className="font-bold">ExAC</span> and <span className="font-bold">gnomAD (2014-2016)</span>, which revealed that every
+                                    healthy individual carries dozens of previously undocumented rare (MV).
                                 </p>
                             </div>
                         </article>
 
                         {/* SECTION 1 */}
-                        <article className="h-[610px] bg-[#e3eee7] border border-[#c5d7cc] rounded-xl overflow-hidden flex flex-col dflex-1 justify-between">
+                        <article className="h-[628px] bg-[#e3eee7] border border-[#c5d7cc] rounded-xl overflow-hidden flex flex-col dflex-1 justify-between">
                             <div className="flex flex-col">
                                 <div className="bg-[#143624] text-white px-4 py-1.5 text-center">
                                     <h2 className="text-[17px] font-bold leading-tight">
@@ -71,18 +72,14 @@ const Alphamissense = () => {
                                 <div className="px-3.5 py-2 text-[16px] leading-[1.38] text-justify flex flex-col gap-2 text-[#14261c]">
                                     <p>
                                         Rather than reacting case-by-case as patients are sequenced, researchers
-                                        pre-calculated all theoretically possible MV in the ~19,000 canonical human
-                                        protein-coding transcripts (~32 million coding DNA bases), establishing the
-                                        finite catalog of potential VUS: ~71 M possible single-nucleotide missense
-                                        substitutions.
+                                        pre-calculated <span className="font-bold">all theoretically possible MV</span> in the ~19,000 canonical human protein-coding transcripts (~32 million coding DNA bases), establishing the
+                                        finite catalog of potential VUS: <span className="font-bold">~71 M possible single-nucleotide missense substitutions</span>.
                                     </p>
                                     <p>
                                         When bioinformaticians compared the 70,000-100,000 clinically classified MV in
-                                        databases like ClinVar against the ~71 M, they realized: after decades of
-                                        experimental genetics, only ~0.1% of the human MV landscape was resolved,
-                                        meaning wet-lab testing alone could never close the remaining 99.9% gap. The
-                                        solution is to pre-compute the functional impact of all 71 M upfront to create
-                                        a public, immediate proteome-wide reference map.
+                                        databases like <span className="font-bold">ClinVar</span> against the ~71 M, they realized: after decades of experimental genetics, only <span className="font-bold">~0.1%</span> of the human MV landscape was resolved, meaning <span className="font-bold">wet-lab testing alone could never close the remaining 99.9% gap</span>.
+                                        <br />
+                                        The solution is to <span className="font-bold">pre-compute the functional impact of all 71 M upfront</span>, to create <span className="font-bold">a public immediate proteome-wide reference map</span>.
                                     </p>
                                 </div>
                             </div>
@@ -95,7 +92,7 @@ const Alphamissense = () => {
                         <article className="bg-[#e3eee7] border border-[#c5d7cc] rounded-xl overflow-hidden flex flex-col">
                             <div className="bg-[#143624] text-white px-4 py-1.5 text-center">
                                 <h2 className="text-[17px] font-bold leading-tight">
-                                    2. How AlphaMissense Works:
+                                    2. How AlphaMissense Works?
                                     <br />
                                     Architecture &amp; Training Strategy
                                 </h2>
@@ -104,15 +101,12 @@ const Alphamissense = () => {
                                 <ul className="list-disc pl-5.5 flex flex-col gap-2">
                                     <li className='text-justify'>
                                         <span className="font-bold">Structural Foundation:</span> Instead of building a
-                                        model from scratch, AlphaMissense reuses the AlphaFold2 architecture. By
-                                        processing Multiple Sequence Alignments (MSAs) of homologous proteins across
-                                        diverse species, the model learns the 3D biophysical constraints of protein
-                                        folding—evaluating whether an amino acid swap physically fits or causes atomic
-                                        repulsion and destabilization.
+                                        model from scratch, <span className="font-bold">AlphaMissense</span> reuses the <span className="font-bold">AlphaFold2 architecture</span>. By
+                                        processing <span className="font-bold">Multiple Sequence Alignments (MSAs)</span> of homologous proteins across diverse species, the model learns the <span className="font-bold">3D biophysical rules</span> of protein folding—evaluating if an amino acid swap fits or causes <span className="font-bold">&lsquo;atomic repulsion&rsquo;</span> and destabilization.
                                     </li>
                                     <li className='text-justify'>
-                                        <span className="font-bold">Training Objective:</span> Pre-trained by masking
-                                        random amino acids in evolutionary sequences, learning to predict both the
+                                        <span className="font-bold">Training Objective:</span> By masking
+                                        random amino acids in evoluti-onary sequences, it learns to predict both the
                                         missing residue identity and 3D protein folding simultaneously.
                                     </li>
                                     <li>
@@ -121,15 +115,12 @@ const Alphamissense = () => {
                                                 &lsquo;Weak Supervision (WS)&rsquo; vs &lsquo;Strong Supervision
                                                 (SS)&rsquo;
                                             </span>:
-                                            Training on clinical databases (SS) introduces bias. Instead, AlphaMissense
-                                            fine-tunes using population allele frequencies (WS) from cohorts like gnomAD:
+                                            Training directly on clinical DB like ClinVar (SS) introduces bias ; well-studied genes and labels can be noisy. Instead, <span className="font-bold">AlphaMissense</span> fine-tunes using <span className="font-bold">population allele frequencies (WS) from human (and primate extending sample size)</span> cohorts such as gnomAD:
                                             <div className="mt-1 pl-2 flex flex-col gap-1 text-[16px]">
-                                                <p>
-                                                    <span className="font-bold">- Benign Proxy:</span> Variants frequently
+                                                <p>-<span className="font-bold"> Benign Proxy:</span> Variants frequently
                                                     observed in healthy populations are <span className="font-bold">&lsquo;tolerated&rsquo;</span>/<span className="font-bold">&lsquo;benign&rsquo;</span>.
                                                 </p>
-                                                <p>
-                                                    <span className="font-bold">- Pathogenic Proxy:</span> Variants absent or
+                                                <p>-<span className="font-bold"> Pathogenic Proxy:</span> Variants absent or
                                                     heavily reduced are interpreted to have been filtered out by natural
                                                     selection, labeled <span className="font-bold">&lsquo;likely pathogenic&rsquo;</span>.
                                                 </p>
@@ -137,35 +128,6 @@ const Alphamissense = () => {
                                         </p>
                                     </li>
                                 </ul>
-
-                                {/* 3-Step Architecture Flowchart (Flex Row) */}
-                                {/* <div className="pt-1.5 flex items-center justify-between gap-2">
-                                    <div className="flex-1 bg-[#c8d8cf] border border-[#9eb8aa] rounded-lg px-2.5 py-2 text-center shadow-xs flex items-center justify-center">
-                                        <p className="text-[14px] font-bold leading-tight text-[#14261c]">
-                                            Homologous
-                                            <br />
-                                            MSAs
-                                            <br />
-                                            (AlphaFold2)
-                                        </p>
-                                    </div>
-                                    <span className="text-[#143624] font-extrabold text-lg shrink-0">→</span>
-                                    <div className="flex-1 bg-[#c8d8cf] border border-[#9eb8aa] rounded-lg px-2.5 py-2 text-center shadow-xs flex items-center justify-center">
-                                        <p className="text-[14px] font-bold leading-tight text-[#14261c]">
-                                            3D Structural
-                                            <br />
-                                            Foundation
-                                        </p>
-                                    </div>
-                                    <span className="text-[#143624] font-extrabold text-lg shrink-0">→</span>
-                                    <div className="flex-[1.5] bg-[#c8d8cf] border border-[#9eb8aa] rounded-lg px-2.5 py-2 text-center shadow-xs flex flex-col items-center justify-center">
-                                        <p className="text-[14px] font-bold leading-tight text-[#14261c]">
-                                            Fine-Tuning via
-                                            <br />
-                                            Weak Supervision
-                                        </p>
-                                    </div>
-                                </div> */}
                             </div>
                         </article>
 
@@ -179,35 +141,30 @@ const Alphamissense = () => {
                                 </div>
 
                                 {/* Split Inner Layout: Left Text (58%) + Right Plot Placeholder (42%) */}
-                                {/* <div className="pl-3.5 pr-2 py-2 text-[16px] leading-[1.38] flex flex-col gap-2 text-[#14261c]"> */}
                                 <ul className="list-disc pl-5.5 pr-2 py-2 text-[16px] leading-[1.38] flex flex-col gap-1.5 ">
-                                    <li className='w-[270px] text-justify'>
-                                        <span className="font-bold">Continuous Pathogenicity Score:</span> For every
-                                        single MV, the model outputs a calibrated log-likelihood score from 0 to 1,
-                                        representing the probability of protein function disruption. Scores are
+                                    <li className='w-[244.5px] text-justify'>
+                                        <span className="font-bold">Continuous Pathogenicity Score:</span> For each
+                                        MV, the model outputs a <span className="font-bold">calibrated log-likelihood score from 0 to 1</span>, representing <span className="font-bold">the probability of protein function disruption</span>. Scores are
                                         divided into three categories:
-                                        <div className="mt-1 font-semibold text-[16px] flex flex-col gap-0.5">
-                                            <p>- 0 to 0.34: Likely benign</p>
-                                            <p>- 0.34 to 0.564: Uncertain</p>
-                                            <p>- 0.564 to 1: Likely pathogenic</p>
-                                        </div>
+                                        <p className="mt-1 text-[16px]">
+                                            -<span className='font-semibold'> 0 to 0.34: Likely benign</span>. <br />
+                                            -<span className='font-semibold'> 0.34 to 0.564: Uncertain</span>. <br />
+                                            -<span className='font-semibold'> 0.564 to 1: Likely pathogenic</span>.
+                                        </p>
                                     </li>
                                     <li className='text-justify mr-1.5'>
                                         <span className="font-bold">Proteome-Wide Classification:</span> Using
-                                        these boundaries, AlphaMissense classified <span className="font-bold">89%</span> of the 71 million MV—assigning <span className="font-bold">57%</span> as <span className="font-bold">&lsquo;likely benign&rsquo;</span> and <span className="font-bold">32% </span>as <span className="font-bold">&lsquo;likely pathogenic&rsquo;</span>, while leaving only 11% as <span className="font-bold">&lsquo;ambiguous&rsquo;</span>.
+                                        these boundaries, AlphaMissense classified <span className="font-bold">89%</span> of the 71 million MV—assigning <span className="font-bold">57%</span> as <span className="font-bold">&lsquo;likely benign&rsquo;</span> and <span className="font-bold">32% </span>as <span className="font-bold">&lsquo;likely pathogenic&rsquo;</span>, while leaving only <span className="font-bold">11% </span> as <span className="font-bold">&lsquo;ambiguous&rsquo;</span>.
                                     </li>
 
                                     {/* Proteome-Wide Classification Stacked Bar */}
                                     <div className="-ml-3 mr-1.5 pb-.5 pt-1 flex flex-col">
                                         <div className="w-full h-6 rounded-sm overflow-hidden flex text-white text-[12px] font-bold shadow-xs">
-                                            <span
-                                                style={{ width: '57%' }}
+                                            <span style={{ width: '57%' }}
                                                 className="bg-[#246a49] flex items-center justify-center">57%</span>
-                                            <span
-                                                style={{ width: '11%' }}
+                                            <span style={{ width: '11%' }}
                                                 className="bg-[#878d89] flex items-center justify-center">11%</span>
-                                            <span
-                                                style={{ width: '32%' }}
+                                            <span style={{ width: '32%' }}
                                                 className="bg-[#c8332b] flex items-center justify-center">32%</span>
                                         </div>
                                         <div className="w-full flex text-[11.5px] font-semibold text-[#14261c] mt-1">
@@ -222,24 +179,45 @@ const Alphamissense = () => {
                                             </div>
                                         </div>
                                     </div>
+
+                                    {/* Linking */}
+                                    <div className='absolute bottom-[118px] left-[445px] w-[517px] h-[20px] bg-[#e3eee7] border border-y-0 border-[#bfd4c7]'></div>
                                 </ul>
-                                {/* </div> */}
                             </div>
                         </article>
                     </div>
                 </div>
 
-                <div className='w-full h-full bg-[#e3eee7] border border-[#bfd4c7] rounded-lg px-4 py-2'>
-                    <ul className="list-disc pl-3.5 flex gap-7 text-[16px] text-justify">
-                        <li>
+                {/* Last 2 paragraphes */}
+                <div className="w-full h-full bg-[#e3eee7] border border-[#bfd4c7] rounded-b-lg rounded-tl-lg px-4 py-2">
+                    <ul className="w-fulist-disc pl-5 flex flex-row items-start gap-7 text-[16px] text-justify">
+                        <li className='w-[330px]'>
                             <span className="font-bold">Gene-Level Essentiality:</span> Averaging
-                            scor- -es across an entire protein identifies essential genes where any
-                            structural perturbation is disease-causing.
+                            scores across an entire protein identifies <span className="font-bold">
+                                essential genes</span>, where <span className="font-bold">any structural
+                                    perturbation is disease-causing</span>.
                         </li>
-                        <li>
-                            <span className="font-bold">Immediate Pipeline Integration:</span> Because all
-                            71 M scores are pre-computed and hosted in standard bioinformatics tools ( &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ensembl VEP, &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;UniProt, and &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;AlphaFold DB), clinical bioinformaticians can instantly annotate
-                            patient VCF files without running heavy GPU inference locally.
+
+                        <li className="flex-1 min-w-0">
+                            <span className="font-bold">Immediate Pipeline Integration:</span>{" "}
+                            Because all 71M scores are pre-computed and hosted in standard
+                            bioinformatics tools (
+                            <span className="inline-flex items-center align-middle rounded font-bold">
+                                <img src={Ensembl} alt="" className="w-4 h-4 rounded-2xl" />
+                                <span>&nbsp;Ensembl VEP</span>
+                            </span>
+                            ,{" "}
+                            <span className="inline-flex items-center align-middle rounded font-bold">
+                                <img src={UniProts} alt="" className="w-4 h-4 rounded-2xl" />
+                                <span>&nbsp;UniProt</span>
+                            </span>
+                            , and{" "}
+                            <span className="inline-flex items-center align-middle rounded font-bold">
+                                <img src={DeepMind} alt="" className="w-4 h-4 rounded-2xl" />
+                                <span>&nbsp;AlphaFold DB</span>
+                            </span>
+                            ), clinical bioinformaticians can <span className="font-bold">instantly annotate patient VCF files
+                                without running heavy GPU inference locally</span>.
                         </li>
                     </ul>
                 </div>

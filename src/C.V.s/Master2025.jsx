@@ -168,7 +168,7 @@ const Master2025 = () => {
                     </div>
                 </section>
             </div>
-            <Download />
+            {/* <Download /> */}
         </div>
     );
 };
