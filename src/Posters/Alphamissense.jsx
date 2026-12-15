@@ -1,7 +1,7 @@
 import React from 'react';
 
-import EMBL from '../assets/EMBL.png';
-import DeepMind from '../assets/DeepMind.png';
+import EMBL from '../assets/BioInfIcons/EMBL.png';
+import DeepMind from '../assets/BioInfIcons/DeepMind.png';
 import Ensembl from '../assets/BioInfIcons/Ensembl.png';
 import UniProts from '../assets/BioInfIcons/UniProts.png';
 
@@ -35,7 +35,7 @@ const Alphamissense = () => {
             {/* ================= 3. MAIN 2-COLUMN BODY (Flex Row) ================= */}
             <main className="relative flex flex-col min-h-0 gap-2">
                 <div className='flex h-fit gap-3'>
-                    {/* ---------- LEFT COLUMN (42% width) ---------- */}
+                    {/* ---------- LEFT COLUMN ---------- */}
                     <div className="w-[50%] h-fit flex flex-col gap-2.5">
                         {/* SECTION 0 */}
                         <article className="bg-[#e3eee7] border border-[#c5d7cc] rounded-xl overflow-hidden flex flex-col">
@@ -86,7 +86,7 @@ const Alphamissense = () => {
                         </article>
                     </div>
 
-                    {/* ---------- RIGHT COLUMN (58% width) ---------- */}
+                    {/* ---------- RIGHT COLUMN ---------- */}
                     <div className="w-[60%] flex flex-col gap-2.5 h-fit">
                         {/* SECTION 2 */}
                         <article className="bg-[#e3eee7] border border-[#c5d7cc] rounded-xl overflow-hidden flex flex-col">
@@ -106,7 +106,7 @@ const Alphamissense = () => {
                                     </li>
                                     <li className='text-justify'>
                                         <span className="font-bold">Training Objective:</span> By masking
-                                        random amino acids in evoluti-onary sequences, it learns to predict both the
+                                        random amino acids in evolutionary sequences, it learns to predict both the
                                         missing residue identity and 3D protein folding simultaneously.
                                     </li>
                                     <li>
@@ -194,7 +194,7 @@ const Alphamissense = () => {
                         <li className='w-[330px]'>
                             <span className="font-bold">Gene-Level Essentiality:</span> Averaging
                             scores across an entire protein identifies <span className="font-bold">
-                                essential genes</span>, where <span className="font-bold">any structural
+                                essential genes</span>, where <span className="font-bold">most structural
                                     perturbation is disease-causing</span>.
                         </li>
 
@@ -237,15 +237,15 @@ const Alphamissense = () => {
                 <div className="flex justify-center gap-5 leading-[1.35] text-[#14261c] font-semibold">
                     <div className="flex gap-1.5">
                         <div className="w-[17px] h-[17px] rounded-full bg-white flex justify-center items-center">
-                            <img src={DeepMind} alt="DeepMind" className='w-[14px] h-[14px]' />
+                            <img src={DeepMind} alt="" className='w-[14px] h-[14px]' />
                         </div>
                         <p>Google DeepMind</p>
                     </div>
                     <div className="flex gap-1.5">
                         <div className="w-[17px] h-[17px] rounded-full bg-white">
-                            <img src={EMBL} alt="EMBL" className='w-[20px] h-[18px] rounded-2xl' />
+                            <img src={EMBL} alt="" className='w-[20px] h-[18px] rounded-2xl' />
                         </div>
-                        <p>EMBL-EBI Training (AlphFold guide)</p>
+                        <p>EMBL-EBI Training (AlphFold course)</p>
                     </div>
                 </div>
             </footer>

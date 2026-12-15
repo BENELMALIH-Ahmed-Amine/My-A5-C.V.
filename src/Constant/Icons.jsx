@@ -2,6 +2,7 @@
 import Word from '../assets/Icons/Word.png'
 import Excel from '../assets/Icons/Excel.png'
 import Powerpoint from '../assets/Icons/Powerpoint.png'
+import Onlyoffice from '../assets/Icons/Onlyoffice.png'
 
 // Dev
 import VSCode from '../assets/Icons/VSCode.svg'
@@ -23,7 +24,9 @@ import R from '../assets/BioInfIcons/R.png'
 import RStudio from '../assets/BioInfIcons/RStudio.png'
 import BioConda from '../assets/BioInfIcons/BioConda.png'
 import NCBI from '../assets/BioInfIcons/NCBI.png'
+import DeepMind from '../assets/BioInfIcons/DeepMind.png'
+import EMBL from '../assets/BioInfIcons/EMBL.png'
 
 
 export default {
-    Word, Excel, Powerpoint, VSCode, HTML5, CSS3, Bootstrap, Sass, JavaScript, React, JSON, TailwindCSS, Git, Laravel, SQLite, GitHub, R, RStudio, BioConda, NCBI }
+    Word, Excel, Powerpoint, Onlyoffice, VSCode, HTML5, CSS3, Bootstrap, Sass, JavaScript, React, JSON, TailwindCSS, Git, Laravel, SQLite, GitHub, R, RStudio, BioConda, NCBI, DeepMind, EMBL }

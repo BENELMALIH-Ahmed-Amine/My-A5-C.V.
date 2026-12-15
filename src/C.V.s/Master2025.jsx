@@ -13,17 +13,17 @@ const Master2025 = () => {
     let array = Object.keys(Icons)
     console.log(array);
 
-    const selected = [array[16], array[17], array[18], array[3], array[13], array[15], array[0], array[1], array[2],]
+    const selected = [array[17], array[18], array[19], array[20], array[21], array[4], array[10], array[14], array[16], array[0], array[1], array[2], array[3]]
     console.log(selected);
 
     return (
         <div id='toPDF' className='w-[794px] h-[1123px] bg-white px-6 py-5'>
             <div className='w-full h-full divide-y-[2px] divide-blue-300'>
-                <section className='w-full pb-[2%] bg-amber-50d0 flex items-center justify-between  '>
+                <section className='w-full pb-[1%] flex items-center justify-between  '>
                     <div className="w-[77%] h-[90%] flex flex-col items-center">
-                        <legend className='font-bold text-[40px] pl-2'>Ahmed Amine Benelmalih</legend>
-                        <legend className='font-semibold mb-7 text-[25px] underline'>M2 en Génomique et Bioinformatique</legend>
-                        <section className="w-fullh-full text-[16px] flex justify-around items-center gap-4">
+                        <legend className='font-bold text-[35px] pl-2'>Ahmed Amine Benelmalih</legend>
+                        <legend className='font-semibold mb-5 text-[21px] underline'>M2 en Génomique et Bioinformatique</legend>
+                        <section className="w-fullh-full text-[13.5px] flex justify-around items-center gap-4">
                             <div className='space-y-[6px]'>
                                 <div className='flex gap-2 items-center'>
                                     <p className='text-amber-600 text-lg'><FaCalendarDays /></p>
@@ -34,7 +34,7 @@ const Master2025 = () => {
                                     <p>amine.ahmed.benel@gmail.com</p>
                                 </div>
                             </div>
-                            <div>
+                            <div className='space-y-[6px]'>
                                 <div className='flex gap-2 items-center'>
                                     <p className='text-[16px]'><BsFillTelephoneFill /></p>
                                     <p>07 71-55 03-11</p>
@@ -46,20 +46,20 @@ const Master2025 = () => {
                             </div>
                         </section>
                     </div>
-                    <div className="w-[170px] h-[180px] rounded-full bg-white">
+                    <div className="w-[150px] h-[155px] rounded-full bg-white">
                         <img src={Profil} className='w-[90%] h-full rounded-full' alt="Profil" />
                     </div>
                 </section>
 
-                <section className='w-full h-[64.7%] pt-3 pb-3.5 flex items-center divide-x-[2px] divide-blue-300'>
+                <section className='w-full h-[66%] pt-3 pb-3.5 flex items-center divide-x-[2px] divide-blue-300'>
                     <section className='w-[32.5%] h-full mr-2 pr-3 text-[16px] divide-y-[2px] divide-blue-300'>
                         {/* TECHINQUES */}
                         <section className='w-full'>
-                            <legend className='font-bold mb-1m.5 text-[18px]'>TECHINQUES</legend>
+                            <legend className='font-bold text-[18px]'>OUTILS</legend>
                             <div className='py-2 flex flex-wrap justify-center gap-x-[14px] -mb-2'>
                                 {
                                     selected.map((i) =>
-                                        <div key={i} className='flex gap-[7px] text-[14px]'>
+                                        <div key={i} className='flex gap-[5px] text-[14px]'>
                                             <img className='w-[18px] h-[18px] mb-3' src={Icons[i]} alt="" />
                                             <span>{i}</span>
                                         </div>
@@ -72,16 +72,15 @@ const Master2025 = () => {
                         </section>
 
                         {/* SAVOIR-ÊTRE */}
-                        <section className='pt-[4px] pb-[8px]'>
+                        <section className='pt-[5px] pb-[8px]'>
                             <legend className='font-bold mb-1 text-[18px]'>SAVOIR-ÊTRE</legend>
                             <p className='ml-1'>- Socialité et Travail en équipe.</p>
                             <p className='ml-1'>- Sens de responsabilité et Leadership.</p>
                             <p className='ml-1'>- Curiosité Scientifique.</p>
-                            <p className='ml-1'>- lorem</p>
                         </section>
 
                         {/* CENTRES D'INTERÊT */}
-                        <section className='pt-[4px] pb-[8px]'>
+                        <section className='pt-[5px] pb-[8px]'>
                             <legend className='font-bold mb-1 text-[18px]'>CENTRES D'INTERÊT</legend>
                             <p className='ml-1'>- Conférences: <br /><span className='ml-2.5'>Scientifique/Culturelle et <span className='ml-2.5'>Thèses Doctorales.</span></span></p>
                             <p className='ml-1'>- Histoire: <br /><span className='ml-2.5'>Culturel/Religieux.</span></p>
@@ -89,7 +88,7 @@ const Master2025 = () => {
                         </section>
 
                         {/* LANGUES */}
-                        <section className='pt-[4px] pb-[8px]'>
+                        <section className='pt-[5px] pb-[8px]'>
                             <legend className='font-bold mb-1 text-[18px]'>LANGUES</legend>
                             <div className='flex flex-col'>
                                 <p className='ml-1'>- Arabe: &nbsp;Soutenu</p>
@@ -103,11 +102,11 @@ const Master2025 = () => {
                         <article className='flex flex-col text-[16px] pb-[5px] pr-3 leading-[25px]'>
                             <p>&nbsp;&nbsp;M2 en Génomique et Bioinformatique à la FSR-UM5, doté d'un esprit collaboratif multidisciplinaire, je souhaite réaliser mon PFE au sein du Hub de Médecine de Précision du CHUI Mohammed VI de Rabat.</p>
 
-                            <p>&nbsp;&nbsp;Motivé par la médecine de précision, je souhaite renforcer mes compétences en bioinformatique au service de patients atteints de cancers et de maladies rares nécessitant des plans thérapeutiques adaptés, en collaboration avec les équipes cliniques.</p>
+                            <p>&nbsp;&nbsp;Motivé par la médecine de précision, je souhaite renforcer mes compétences en bioinformatique au service de patients atteints de cancers, de maladies génétiques ou rares nécessitant des plans thérapeutiques adaptés, en collaboration avec les équipes cliniques.</p>
                         </article>
 
                         {/* FORMATION */}
-                        <article className='pt-[7px]'>
+                        <article className='pt-[9px]'>
                             <legend className='text-[20px] font-bold mb-1.5'>FORMATION</legend>
 
                             <section className='flex flex-col ml-1 mb-1'>
@@ -127,19 +126,19 @@ const Master2025 = () => {
                         </article>
 
                         {/* EXPÉRIENCES PROFESSIONNELLES */}
-                        <article className='pt-[7px]'>
+                        <article className='pt-[9px]'>
                             <legend className='text-[20px] font-bold mb-1.5'>EXPÉRIENCES PROFESSIONNELLES</legend>
 
                             <section className='flex flex-col ml-1 mb-1'>
                                 <legend className='text-[16px] font-semibold'>Projet d'assemblage de novo</legend>
                                 <div className='flex flex-col'>
                                     <p className='text-[15px] ml-2.5'>Faculté des Sciences UM5 Rabat (2026)</p>
-                                    <p className='text-[15px] ml-2.5'>- Outils Bioinformatiques: LonQC, Peorechop, Flye,...</p>
+                                    <p className='text-[15px] ml-2.5'>- Outils Bioinformatiques: LonQC, Peorechop, Flye, ...</p>
                                 </div>
                             </section>
 
                             <section className='flex flex-col ml-1 mb-1'>
-                                    <legend className='text-[16px] font-semibold'>2 Projet-Finaux Front-End & Back-End</legend>
+                                <legend className='text-[16px] font-semibold'>2 Projet-Finaux Front-End & Back-End</legend>
                                 <div className='flex flex-col'>
                                     <p className='text-[15px] ml-2.5'>Y-nov Casablanca (2024) & LionsGeek-2M (2025)</p>
                                     <p className='text-[15px] ml-2.5'>- Manipulation du: LARAVEL, SQlite, Tailwind CSS.</p>

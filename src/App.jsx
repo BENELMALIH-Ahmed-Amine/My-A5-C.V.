@@ -31,7 +31,7 @@ function App() {
     <div className='w-full h-full flex items-center justify-center bg-amber-500'>
       <Routes>
         {/* C. V.s */}
-        <Route path='/' element={<Master2025 />} />
+        {/* <Route path='/' element={<Master2025 />} /> */}
         {/* <Route path='/' element={<Dev_Full2025 />} /> */}
 
         {/* Cards */}
@@ -42,7 +42,7 @@ function App() {
         {/* <Route path='/' element={<Taha />} /> */}
 
         {/* Poesters */}
-        {/* <Route path='/' element={<Alphamissense />} /> */}
+        <Route path='/' element={<Alphamissense />} />
         <Route path='/' element={<DownLoad />} />
 
       </Routes>
